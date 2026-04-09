@@ -1,16 +1,19 @@
 import java.util.Scanner;
 
-//messy code
+//method for character counting
 void char_count(String str){
      // character counting
      int Characters = 0;
         for (i = 0; i < str.length(); i++) {
             Characters = Characters + 1;
         }
+        //printing the number of character
           System.out.println("Characters: " + Characters);
 }
+//method for word count
 void word_count(String str){
     int words=0;
+    //word counting.
       if (str.length() > 0)
             Words = 1;
 
@@ -18,9 +21,11 @@ void word_count(String str){
             if (str.charAt(i) == ' ')
                 Words = Words + 1;
         }
+        //printing the number of words
           System.out.println("Words: " + Words);
 
 }
+//method for vowel count
  void vowel_count(String str){
     int Vowels = 0;
     
@@ -49,20 +54,26 @@ void word_count(String str){
                 Vowels = Vowels + 1;
 
         }
+        //printing the number of vowel
         System.out.println("Vowels: " + Vowels);
 }
+
+//main class
 public class TextTool {
 
     public static void main(String[] args) {
-
+        //creating object
         Scanner scann = new Scanner(System.in);
-
+        
+        //variable declare
         String str;
         int i = 0;
-
+       
+        //input sentence
         System.out.println("Enter sentence:");
          str = scann.nextLine();
-
+        
+        //method calling 
         Char_count(str);
         word_count(str);
         vowel_count(str);
