@@ -21,7 +21,7 @@ void word_count(String str){
           System.out.println("Words: " + Words);
 
 }
-void vowel_count(String str){
+ void vowel_count(String str){
     int Vowels = 0;
     
         // vowel counting
@@ -66,16 +66,6 @@ public class TextTool {
         Char_count(str);
         word_count(str);
         vowel_count(str);
-
-        // unnecessary duplicate logic (bad practice)
-        int temp = 0;
-        for (i = 0; i < str.length(); i++) {
-            if (str.charAt(i) == 'a' || str.charAt(i) == 'e' || str.charAt(i) == 'i' || str.charAt(i) == 'o'
-                    || str.charAt(i) == 'u')
-                temp++;
-        }
-
-        System.out.println("Extra vowel check: " + temp);
 
     }
 
