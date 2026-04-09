@@ -1,72 +1,73 @@
 import java.util.Scanner;
+
 //messy code
 public class TextTool {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner scan = new Scanner(System.in);
 
-        String s;
-        int a=0,b=0,c=0;
-        int i=0;
+        String str;
+        int Characters = 0, Words = 0, Vowels = 0;
+        int i = 0;
 
         System.out.println("Enter sentence:");
-        s = sc.nextLine();
+         str = scan.nextLine();
 
         // character counting
-        for(i=0;i<s.length();i++){
-            a=a+1;
+        for (i = 0; i < str.length(); i++) {
+            Characters = Characters + 1;
         }
 
         // word counting
-        if(s.length()>0)
-            b=1;
+        if (str.length() > 0)
+            Words = 1;
 
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)==' ')
-                b=b+1;
+        for (i = 0; i < str.length(); i++) {
+            if (str.charAt(i) == ' ')
+                Words = Words + 1;
         }
 
         // vowel counting
-        for(i=0;i<s.length();i++){
+        for (i = 0; i < str.length(); i++) {
 
-            if(s.charAt(i)=='a')
-                c=c+1;
-            else if(s.charAt(i)=='e')
-                c=c+1;
-            else if(s.charAt(i)=='i')
-                c=c+1;
-            else if(s.charAt(i)=='o')
-                c=c+1;
-            else if(s.charAt(i)=='u')
-                c=c+1;
-            else if(s.charAt(i)=='A')
-                c=c+1;
-            else if(s.charAt(i)=='E')
-                c=c+1;
-            else if(s.charAt(i)=='I')
-                c=c+1;
-            else if(s.charAt(i)=='O')
-                c=c+1;
-            else if(s.charAt(i)=='U')
-                c=c+1;
+            if (str.charAt(i) == 'a')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'e')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'i')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'o')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'u')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'A')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'E')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'I')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'O')
+                Vowels = Vowels + 1;
+            else if (str.charAt(i) == 'U')
+                Vowels = Vowels + 1;
 
         }
 
-        System.out.println("Characters: "+a);
-        System.out.println("Words: "+b);
-        System.out.println("Vowels: "+c);
+        System.out.println("Characters: " + Characters);
+        System.out.println("Words: " + Words);
+        System.out.println("Vowels: " + Vowels);
 
         // unnecessary duplicate logic (bad practice)
-        int temp=0;
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
+        int temp = 0;
+        for (i = 0; i < str.length(); i++) {
+            if (str.charAt(i) == 'a' || str.charAt(i) == 'e' || str.charAt(i) == 'i' || str.charAt(i) == 'o'
+                    || str.charAt(i) == 'u')
                 temp++;
         }
 
-        System.out.println("Extra vowel check: "+temp);
+        System.out.println("Extra vowel check: " + temp);
 
     }
 
 }
-
