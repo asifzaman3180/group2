@@ -1,33 +1,29 @@
 import java.util.Scanner;
 
 //messy code
-public class TextTool {
-
-    public static void main(String[] args) {
-
-        Scanner scan = new Scanner(System.in);
-
-        String str;
-        int Characters = 0, Words = 0, Vowels = 0;
-        int i = 0;
-
-        System.out.println("Enter sentence:");
-         str = scan.nextLine();
-
-        // character counting
+void char_count(String str){
+     // character counting
+     int Characters = 0;
         for (i = 0; i < str.length(); i++) {
             Characters = Characters + 1;
         }
-
-        // word counting
-        if (str.length() > 0)
+          System.out.println("Characters: " + Characters);
+}
+void word_count(String str){
+    int words=0;
+      if (str.length() > 0)
             Words = 1;
 
         for (i = 0; i < str.length(); i++) {
             if (str.charAt(i) == ' ')
                 Words = Words + 1;
         }
+          System.out.println("Words: " + Words);
 
+}
+void vowel_count(String str){
+    int Vowels = 0;
+    
         // vowel counting
         for (i = 0; i < str.length(); i++) {
 
@@ -53,10 +49,23 @@ public class TextTool {
                 Vowels = Vowels + 1;
 
         }
-
-        System.out.println("Characters: " + Characters);
-        System.out.println("Words: " + Words);
         System.out.println("Vowels: " + Vowels);
+}
+public class TextTool {
+
+    public static void main(String[] args) {
+
+        Scanner scann = new Scanner(System.in);
+
+        String str;
+        int i = 0;
+
+        System.out.println("Enter sentence:");
+         str = scann.nextLine();
+
+        Char_count(str);
+        word_count(str);
+        vowel_count(str);
 
         // unnecessary duplicate logic (bad practice)
         int temp = 0;
