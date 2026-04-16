@@ -7,7 +7,7 @@ public class TextTool {
         Scanner sc = new Scanner(System.in);
 
         String s;
-        int a=0,b=0,c=0;
+        int a =0,b=0,c=0;
         int i=0;
 
         System.out.println("Enter sentence:");
