@@ -6,61 +6,61 @@ public class TextTool {
 
         Scanner sc = new Scanner(System.in);
 
-        String s;
-        int a =0,b=0,c=0;
-        int i=0;
+        String sentence;
+        int sentanceLength=0,wordCount=0,vowelCount=0;
+        int extra_VowelCount=0;
 
         System.out.println("Enter sentence:");
-        s = sc.nextLine();
+        sentence = sc.nextLine();
 
         // character counting
-        for(i=0;i<s.length();i++){
-            a=a+1;
+        for(extra_VowelCount=0;extra_VowelCount<sentence.length();extra_VowelCount++){
+            sentanceLength=sentanceLength+1;
         }
 
         // word counting
-        if(s.length()>0)
-            b=1;
+        if(sentence.length()>0)
+            wordCount=1;
 
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)==' ')
-                b=b+1;
+        for(extra_VowelCount=0;extra_VowelCount<sentence.length();extra_VowelCount++){
+            if(sentence.charAt(extra_VowelCount)==' ')
+                wordCount=wordCount+1;
         }
 
         // vowel counting
-        for(i=0;i<s.length();i++){
+        for(extra_VowelCount=0;extra_VowelCount<sentence.length();extra_VowelCount++){
 
-            if(s.charAt(i)=='a')
-                c=c+1;
-            else if(s.charAt(i)=='e')
-                c=c+1;
-            else if(s.charAt(i)=='i')
-                c=c+1;
-            else if(s.charAt(i)=='o')
-                c=c+1;
-            else if(s.charAt(i)=='u')
-                c=c+1;
-            else if(s.charAt(i)=='A')
-                c=c+1;
-            else if(s.charAt(i)=='E')
-                c=c+1;
-            else if(s.charAt(i)=='I')
-                c=c+1;
-            else if(s.charAt(i)=='O')
-                c=c+1;
-            else if(s.charAt(i)=='U')
-                c=c+1;
+            if(sentence.charAt(extra_VowelCount)=='a')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='e')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='i')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='o')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='u')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='A')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='E')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='I')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='O')
+                vowelCount=vowelCount+1;
+            else if(sentence.charAt(extra_VowelCount)=='U')
+                vowelCount=vowelCount+1;
 
         }
 
-        System.out.println("Characters: "+a);
-        System.out.println("Words: "+b);
-        System.out.println("Vowels: "+c);
+        System.out.println("Characters: "+sentanceLength);
+        System.out.println("Words: "+wordCount);
+        System.out.println("Vowels: "+vowelCount);
 
         // unnecessary duplicate logic (bad practice)
         int temp=0;
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
+        for(extra_VowelCount=0;extra_VowelCount<sentence.length();extra_VowelCount++){
+            if(sentence.charAt(extra_VowelCount)=='a'||sentence.charAt(extra_VowelCount)=='e'||sentence.charAt(extra_VowelCount)=='i'||sentence.charAt(extra_VowelCount)=='o'||sentence.charAt(extra_VowelCount)=='u')
                 temp++;
         }
 
