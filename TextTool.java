@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class TextTool {
-
+//this proses for messy code
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -46,6 +46,7 @@ public class TextTool {
         }
         //documentation
         int two=0;
+        int one=0;
 
         return count;
     }
