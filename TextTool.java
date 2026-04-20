@@ -4,51 +4,51 @@ public class TextTool {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner text = new Scanner(System.in);
 
-        String s;
+        String sentence;
         int a=0,b=0,c=0;
         int i=0;
 
         System.out.println("Enter sentence:");
-        s = sc.nextLine();
+        sentence = text.nextLine();
 
         // character counting
-        for(i=0;i<s.length();i++){
+        for(i=0;i<sentence.length();i++){
             a=a+1;
         }
 
         // word counting
-        if(s.length()>0)
+        if(sentence.length()>0)
             b=1;
 
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)==' ')
+        for(i=0;i<sentence.length();i++){
+            if(sentence.charAt(i)==' ')
                 b=b+1;
         }
 
         // vowel counting
-        for(i=0;i<s.length();i++){
+        for(i=0;i<sentence.length();i++){
 
-            if(s.charAt(i)=='a')
+            if(sentence.charAt(i)=='a')
                 c=c+1;
-            else if(s.charAt(i)=='e')
+            else if(sentence.charAt(i)=='e')
                 c=c+1;
-            else if(s.charAt(i)=='i')
+            else if(sentence.charAt(i)=='i')
                 c=c+1;
-            else if(s.charAt(i)=='o')
+            else if(sentence.charAt(i)=='o')
                 c=c+1;
-            else if(s.charAt(i)=='u')
+            else if(sentence.charAt(i)=='u')
                 c=c+1;
-            else if(s.charAt(i)=='A')
+            else if(sentence.charAt(i)=='A')
                 c=c+1;
-            else if(s.charAt(i)=='E')
+            else if(sentence.charAt(i)=='E')
                 c=c+1;
-            else if(s.charAt(i)=='I')
+            else if(sentence.charAt(i)=='I')
                 c=c+1;
-            else if(s.charAt(i)=='O')
+            else if(sentence.charAt(i)=='O')
                 c=c+1;
-            else if(s.charAt(i)=='U')
+            else if(sentence.charAt(i)=='U')
                 c=c+1;
 
         }
@@ -59,8 +59,8 @@ public class TextTool {
 
         // unnecessary duplicate logic (bad practice)
         int temp=0;
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
+        for(i=0;i<sentence.length();i++){
+            if(sentence.charAt(i)=='a'||sentence.charAt(i)=='e'||sentence.charAt(i)=='i'||sentence.charAt(i)=='o'||sentence.charAt(i)=='u')
                 temp++;
         }
 
