@@ -34,7 +34,7 @@ class TextAnalyzer {
 
         if (trimmed.isEmpty()) {
             return 0;
-        }
+        }jgjgj
 
         return trimmed.split("\\s+").length;
     }
