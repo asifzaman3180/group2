@@ -9,45 +9,9 @@ public class TextTool {
         System.out.println("Enter sentence:");
         sentence = sc.nextLine();
 
-        // character counting
-        for(int i=0;i<sentence.length();i++){
-            char_count++;
-        }
-
-        // word counting
-        if(sentence.length()>0)
-            word_count=1;
-
-        for(int i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)==' ')
-                word_count++;
-        }
-
-        // vowel counting
-        for(int i=0;i<sentence.length();i++){
-
-            if(sentence.charAt(i)=='a')
-                vowel_count++;
-            else if(sentence.charAt(i)=='e')
-                vowel_count++;
-            else if(sentence.charAt(i)=='i')
-                vowel_count++;
-            else if(sentence.charAt(i)=='o')
-                vowel_count++;
-            else if(sentence.charAt(i)=='u')
-                vowel_count++;
-            else if(sentence.charAt(i)=='A')
-                vowel_count++;
-            else if(sentence.charAt(i)=='E')
-                vowel_count++;
-            else if(sentence.charAt(i)=='I')
-                vowel_count++;
-            else if(sentence.charAt(i)=='O')
-                vowel_count++;
-            else if(sentence.charAt(i)=='U')
-                vowel_count++;
-
-        }
+        char_count=charCount(sentence);  // character counting
+        word_count=wordCount(sentence);  // word counting
+        vowel_count=vowelCount(sentence); // vowel counting
 
         System.out.println("Characters: "+char_count);
         System.out.println("Words: "+word_count);
@@ -55,14 +19,39 @@ public class TextTool {
 
         // unnecessary duplicate logic (bad practice)
         int temp=0;
-        for(int i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)=='a'||sentence.charAt(i)=='e'||sentence.charAt(i)=='i'||sentence.charAt(i)=='o'||sentence.charAt(i)=='u')
+        String vow="aeiou";
+        for(char ch : sentence.toCharArray()){
+            if(vow.contains(String.valueOf(ch)))
                 temp++;
         }
-
-        System.out.println("Extra vowel check: "+temp);
-
+        System.out.println("Extra vowel check(small letter): "+temp);
     }
 
+    static int vowelCount(String str){
+          String vowel="aeiouAEIOU";
+          int count=0;
+          for(char ch : str.toCharArray()){
+             if(vowel.contains(String.valueOf(ch)))
+                count++;
+          }
+          return count;
+    }
+
+    static int charCount(String str){
+        int cnt=0;
+        for(char ch : str.toCharArray()){
+            if(ch!=' ') cnt++;
+        }
+        return cnt;
+    }
+    
+    static int wordCount(String str){
+        int count=0;
+        if(str.length()>0) count++;
+        for(char ch : str.toCharArray()){
+            if(ch==' ') count++;
+        }
+        return count;
+    }
 }
 
