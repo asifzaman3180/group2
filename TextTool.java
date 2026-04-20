@@ -19,7 +19,7 @@ public class TextTool {
         }
 
         // word counting
-        if(s.length()>0)
+        if (s.length()>0)
             b=1;
 
         for(i=0;i<s.length();i++){
