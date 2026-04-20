@@ -2,6 +2,18 @@ import java.util.Scanner;
 
 public class TextTool {
 
+    public static void TextTool(){
+        Scanner sc = new Scanner(System.in);
+
+        String sentence;
+        int character_count, word_count,vowel_count;
+        int i=0;
+
+        System.out.println("Enter sentence:");
+        sentence = sc.nextLine();
+        
+    }
+
     public static int characters(String sentence){
         int i=0;
         int character_count =0;
@@ -57,26 +69,11 @@ public class TextTool {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        TextTool obj = new TextTool();
 
-        String sentence;
-        int character_count, word_count,vowel_count;
-        int i=0;
-
-        System.out.println("Enter sentence:");
-        sentence = sc.nextLine();
-
-        character_count = characters(sentence);
-
-        // word counting    
-        word_count=words(sentence);
-
-        // vowel counting
-        vowel_count = vowels(sentence);
-
-        System.out.println("Characters: "+character_count);
-        System.out.println("Words: "+word_count);
-        System.out.println("Vowels: "+vowel_count);
+        System.out.println("Characters: "+obj.characters());
+        System.out.println("Words: "+ obj.words);
+        System.out.println("Vowels: "+obj.vowels);
 
         // unnecessary duplicate logic (bad practice)
         int temp=0;
