@@ -65,6 +65,7 @@ public class TextTool {
         }
 
         System.out.println("Extra vowel check: "+temp);
+        
 
     }
 
