@@ -2,12 +2,11 @@ import java.util.Scanner;
 
 public class TextTool {
 
-    public int count(String[] &sentence) {
+    public int countVowels(String[] &sentence) {
         
-        int index;
         int vowels = 0;
 
-        for(index = 0; index < sentence.length(); index++){
+        for(int index = 0; index < sentence.length(); index++){
 
             if(sentence.charAt(index)=='a')
                 vowels++;
@@ -30,7 +29,36 @@ public class TextTool {
             else if(sentence.charAt(index)=='U')
                 vowels++;
         }
+
         return vowels;
+
+    }
+
+    public int countWords(String[] &sentence) {
+
+        int words = 0;
+
+        if(sentence.length() > 0)
+            words = 1;
+
+        for(int index = 0; index < sentence.length(); index++){
+            if(sentence.charAt(index)==' ')
+                words++;
+        }
+
+        return words;
+
+    }
+
+    public int countCharacters(String[] &sentence) {
+
+        int characters = 0;
+
+        for(int index = 0; index < sentence.length(); index++){
+            characters++;
+        }
+
+        return characters;
     }
 
     public static void main(String[] args) {
@@ -39,27 +67,18 @@ public class TextTool {
 
         String sentence;
         int characters = 0, words = 0, vowels = 0;
-        int index = 0;
 
         System.out.println("Enter sentence:");
         sentence = sc.nextLine();
 
         // character counting
-        for(index = 0; index < sentence.length(); index++){
-            characters++;
-        }
+        characters = countCharacters(sentence);
 
         // word counting
-        if(sentence.length() > 0)
-            words = 1;
-
-        for(index = 0; index < sentence.length(); index++){
-            if(sentence.charAt(index)==' ')
-                words++;
-        }
+        words = countWords(sentence);
 
         // vowel counting
-        vowels = count(sentence);
+        vowels = countVowels(sentence);
 
         System.out.println("Characters: " + characters);
         System.out.println("Words: " + words);
