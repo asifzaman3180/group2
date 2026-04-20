@@ -1,23 +1,33 @@
 import java.util.Scanner;
 
+//DIdnt add OOP STUCTURES
 public class TextTool {
 
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in); // fixed scanner name
 
-        String sentence;
-        int characters=0,words=0,vowels=0;
+        String sentence;// s named to sentence
+        /*a named as characters,
+        b named as words,
+        c named as vowels and
+        i named as index */
+        int characters=0,words=0,vowels=0; 
         int index=0;
 
-        System.out.println("Enter sentence:");
+        System.out.println("Enter sentence:"); //taking input as sentence
         sentence = scanner.nextLine();
-
+        //method called for countinh charachters in the sentence
         characters = countCharacters(sentence, characters);
-        words = countWords(sentence,vowels);
-        vowels = countVowels(sentence, vowels);
 
+        //method called for countinng words in the sentence
+        words = countWords(sentence,vowels);
+
+        //method called for counting vowels in the sentence
+        vowels = countVowels(sentence, vowels); 
+
+        //outputs of numbers of characters,words and vowels
         System.out.println("Characters: "+characters);
         System.out.println("Words: "+words);
         System.out.println("Vowels: "+vowels);
@@ -31,11 +41,12 @@ public class TextTool {
 
         System.out.println("Extra vowel check: "+temp);
 
-        scanner.close();
+        scanner.close(); // added close method for scanner.best practice
 
-    }
+    } // end of main function/method
 
-     
+    
+     //method for counting characters
     static int countCharacters(String sentence, int characters){
         
         int index;
@@ -46,7 +57,7 @@ public class TextTool {
         return characters;
     }
 
-    
+    //method for counting words
     static int countWords(String sentence,int words){
         int index; 
         if(sentence.length()>0)
@@ -60,7 +71,7 @@ public class TextTool {
         return words;
     }
 
-
+    //method for counting vowels
     static int countVowels(String sentence,int vowels){
 
         int index;
