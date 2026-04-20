@@ -2,23 +2,19 @@ import java.util.Scanner;
 
 public class TextTool {
 
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        String sentence;
-        int character_count=0, word_count=0,vowel_count=0;
+    public static int characters(String sentence){
         int i=0;
-
-        System.out.println("Enter sentence:");
-        sentence = sc.nextLine();
-
-        // character counting
+        int character_count =0;
         for(i=0;i<sentence.length();i++){
             character_count=character_count+1;
         }
+        return character_count ;
 
-        // word counting
+    }
+
+    public static int words(String sentence){
+        int i=0;
+        int word_count =0;
         if (sentence.length()>0)
             word_count=1;
 
@@ -26,8 +22,11 @@ public class TextTool {
             if(sentence.charAt(i)==' ')
                 word_count=word_count+1;
         }
+        return word_count ;
 
-        // vowel counting
+    }
+
+    public static int vowels(String sentence){
         for(i=0;i<sentence.length();i++){
 
             if(sentence.charAt(i)=='a')
@@ -52,6 +51,28 @@ public class TextTool {
                 vowel_count=vowel_count+1;
 
         }
+
+        return vowel_count;
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        String sentence;
+        int character_count, word_count,vowel_count;
+        int i=0;
+
+        System.out.println("Enter sentence:");
+        sentence = sc.nextLine();
+
+        character_count = characters(sentence);
+
+        // word counting    
+        word_count=words(sentence);
+
+        // vowel counting
+        vowel_count = vowels(sentence);
 
         System.out.println("Characters: "+character_count);
         System.out.println("Words: "+word_count);
