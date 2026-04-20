@@ -1,47 +1,32 @@
 import java.util.Scanner;
 
-public class TextTool {
+// Class that represents text analysis
+class TextAnalyzer {
+    private String text;
 
-    public static void main(String[] args) {
-        String text = getInput();
-
-        displayResults(text);
+    // Constructor
+    public TextAnalyzer(String text) {
+        this.text = text;
     }
 
-    // Method to take input
-    public static String getInput() {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a sentence: ");
-        String input = sc.nextLine();
-        sc.close();
-        return input;
-    }
-
-    // Method to display all results
-    public static void displayResults(String text) {
-        System.out.println("Characters: " + countCharacters(text));
-        System.out.println("Words: " + countWords(text));
-        System.out.println("Vowels: " + countVowels(text));
-    }
-
-    // Count total characters
-    public static int countCharacters(String text) {
+    // Method to count characters
+    public int countCharacters() {
         return text.length();
     }
 
-    // Count total words
-    public static int countWords(String text) {
-        text = text.trim();
+    // Method to count words
+    public int countWords() {
+        String trimmed = text.trim();
 
-        if (text.isEmpty()) {
+        if (trimmed.isEmpty()) {
             return 0;
         }
 
-        return text.split("\\s+").length;
+        return trimmed.split("\\s+").length;
     }
 
-    // Count vowels
-    public static int countVowels(String text) {
+    // Method to count vowels
+    public int countVowels() {
         int count = 0;
 
         for (int i = 0; i < text.length(); i++) {
@@ -54,5 +39,25 @@ public class TextTool {
         }
 
         return count;
+    }
+}
+
+// Main class
+public class TextTool {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a sentence: ");
+        String input = sc.nextLine();
+
+        // Create object
+        TextAnalyzer analyzer = new TextAnalyzer(input);
+
+        // Use object methods
+        System.out.println("Characters: " + analyzer.countCharacters());
+        System.out.println("Words: " + analyzer.countWords());
+        System.out.println("Vowels: " + analyzer.countVowels());
+
+        sc.close();
     }
 }
