@@ -27,8 +27,8 @@ public class TextTool {
                 word_count=word_count+1;
         }
 
-        // vowel counting
-        for(i=0;i<str.length();i++){
+        // vowel counting (Bad technique)
+        /*for(i=0;i<str.length();i++){
 
             if(str.charAt(i)=='a')
                 vow_count=vow_count+1;
@@ -51,20 +51,20 @@ public class TextTool {
             else if(str.charAt(i)=='U')
                 vow_count=vow_count+1;
 
-        }
+        }*/
 
         System.out.println("Characters: "+char_count);
         System.out.println("Words: "+word_count);
-        System.out.println("Vowels: "+vow_count);
+        //System.out.println("Vowels: "+vow_count);
 
-        // unnecessary duplicate logic (bad practice)
-        /*int temp=0;
+        // smart logic (not bad practice)
+        //int temp=0;
         for(i=0;i<str.length();i++){
-            if(str.charAt(i)=='a'||str.charAt(i)=='e'||str.charAt(i)=='i'||str.charAt(i)=='o'||str.charAt(i)=='u')
-                temp++;
+            if(str.charAt(i)=='a'||str.charAt(i)=='e'||str.charAt(i)=='i'||str.charAt(i)=='o'||str.charAt(i)=='u'||str.charAt(i)=='A'||str.charAt(i)=='E'||str.charAt(i)=='I'||str.charAt(i)=='O'||str.charAt(i)=='U')
+                vow_count++;
         }
-
-        System.out.println("Extra vowel check: "+temp);*/
+        System.out.println("Vowels: "+vow_count);
+        //System.out.println("Extra vowel check: "+temp);
 
     }
 
