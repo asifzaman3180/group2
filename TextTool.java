@@ -7,18 +7,38 @@ public class TextTool {
         Scanner input = new Scanner(System.in);
 
         String sentence;
-        int charecter=0,words=0,vowels=0;
-        int i=0;
 
         System.out.println("Enter sentence:");
         sentence = input.nextLine();
+
+        countCharecter(sentence);
+        countWords(sentence);
+        countVowels(sentence);
+
+       
+
+       
+
+
+        
+
+    }
+    
+    public static void countCharecter(String sentence){
+        int charecter=0;
+        int i=0;
 
         // character counting
         for(i=0;i<sentence.length();i++){
             charecter=charecter+1;
         }
+        System.out.println("Characters: "+charecter);
+    }
+    public static void countWords(String sentence){
+        int words=0;
+        int i=0;
 
-        // word counting
+         // word counting
         if(sentence.length()>0)
             words=1;
 
@@ -27,7 +47,14 @@ public class TextTool {
                 words=words+1;
         }
 
-        // vowel counting
+        System.out.println("Words: "+words);
+
+    }
+    public static void countVowels(String sentence){
+        int vowels=0;
+        int i=0;
+
+         // vowel counting
         for(i=0;i<sentence.length();i++){
 
             if(sentence.charAt(i)=='a')
@@ -50,21 +77,8 @@ public class TextTool {
                 vowels=vowels+1;
             else if(sentence.charAt(i)=='U')
                 vowels=vowels+1;
-
         }
-
-        System.out.println("Characters: "+charecter);
-        System.out.println("Words: "+words);
         System.out.println("Vowels: "+vowels);
-
-        // unnecessary duplicate logic (bad practice)
-        int temp=0;
-        for(i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)=='a'||sentence.charAt(i)=='e'||sentence.charAt(i)=='i'||sentence.charAt(i)=='o'||sentence.charAt(i)=='u')
-                temp++;
-        }
-
-        System.out.println("Extra vowel check: "+temp);
 
     }
 
