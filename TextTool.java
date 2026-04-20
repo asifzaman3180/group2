@@ -1,34 +1,25 @@
 import java.util.Scanner;
- 
-public class TextTool {
 
-    public static void main(String[] args) {
+public static int countCharacters(String sentence)
+{
+    return sentence.length();
+}
 
-        Scanner scanner = new Scanner(System.in);
+public static int countWords(String sentence)
+{
 
-        String sentence;
-        int character=0,word=0,vowel=0;
-        int i=0;
-
-        System.out.println("Enter sentence:");
-        sentence = scanner.nextLine();
-
-        // character counting
-        for(i=0;i<sentence.length();i++){
-            character=character+1;
-        }
-
-        // word counting
-        if(sentence.length()>0)
+    if(sentence.length()>0)
             word=1;
 
-        for(i=0;i<sentence.length();i++){
+        for(int i=0;i<sentence.length();i++){
             if(sentence.charAt(i)==' ')
                 word=word+1;
         }
-
-        // vowel counting
-        for(i=0;i<sentence.length();i++){
+        return word;
+}
+public static int countVowels(String sentence)
+{
+   for(int i=0;i<sentence.length();i++){
 
             if(sentence.charAt(i)=='a')
                 vowel=vowel+1;
@@ -52,20 +43,30 @@ public class TextTool {
                 vowel=vowel+1;
 
         }
+        return vowel;
+}
 
+public static void print()
+{
         System.out.println("Characters: "+character);
         System.out.println("Words: "+word);
         System.out.println("Vowels: "+vowel);
+}
+public class TextTool {
 
-        // unnecessary duplicate logic (bad practice)
-        int temp=0;
-        for(i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)=='a'||sentence.charAt(i)=='e'||sentence.charAt(i)=='i'||sentence.charAt(i)=='o'||sentence.charAt(i)=='u')
-                temp++;
-        }
+    public static void main(String[] args) {
 
-        System.out.println("Extra vowel check: "+temp);
+        Scanner scanner = new Scanner(System.in);
 
+        String sentence;
+        System.out.println("Enter sentence:");
+        sentence = scanner.nextLine();
+
+        int character =TextTool.coutCharacters( sentence);
+        int word = TextTool.countWords( sentence); 
+        int vowel = TextTool.countVowels( sentence);
+
+        print();
     }
 
 }
