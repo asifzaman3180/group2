@@ -1,72 +1,90 @@
 import java.util.Scanner;
 
-public class TextTool {
-
-    public static void main(String[] args) {
-
+public class Counting {
+     //constructor
+    public static void Counting(){
         Scanner sc = new Scanner(System.in);
 
-        String s;
-        int a=0,b=0,c=0;
+        String sentence;
+        int character_count, word_count,vowel_count;
         int i=0;
 
         System.out.println("Enter sentence:");
-        s = sc.nextLine();
-
-        // character counting
-        for(i=0;i<s.length();i++){
-            a=a+1;
-        }
-
-        // word counting
-        if(s.length()>0)
-            b=1;
-
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)==' ')
-                b=b+1;
-        }
-
-        // vowel counting
-        for(i=0;i<s.length();i++){
-
-            if(s.charAt(i)=='a')
-                c=c+1;
-            else if(s.charAt(i)=='e')
-                c=c+1;
-            else if(s.charAt(i)=='i')
-                c=c+1;
-            else if(s.charAt(i)=='o')
-                c=c+1;
-            else if(s.charAt(i)=='u')
-                c=c+1;
-            else if(s.charAt(i)=='A')
-                c=c+1;
-            else if(s.charAt(i)=='E')
-                c=c+1;
-            else if(s.charAt(i)=='I')
-                c=c+1;
-            else if(s.charAt(i)=='O')
-                c=c+1;
-            else if(s.charAt(i)=='U')
-                c=c+1;
-
-        }
-
-        System.out.println("Characters: "+a);
-        System.out.println("Words: "+b);
-        System.out.println("Vowels: "+c);
-
-        // unnecessary duplicate logic (bad practice)
-        int temp=0;
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
-                temp++;
-        }
-
-        System.out.println("Extra vowel check: "+temp);
-
+        sentence = sc.nextLine();
+        
     }
 
+    //counting characters
+    public static int characters(){
+        int i=0;
+        int character_count =0;
+        for(i=0;i<sentence.length();i++){
+            character_count=character_count+1;
+        }
+        
+         return character_count;
+    }
+    
+    //counting words
+    public static int words(){
+        int i=0;
+        int word_count =0;
+        if (sentence.length()>0)
+            word_count=1;
+
+        for(i=0;i<sentence.length();i++){
+            if(sentence.charAt(i)==' ')
+                word_count=word_count+1;
+        }
+        System.out.println("word count:"+word_count) ;
+         return word_count;
+    }
+
+    //counting vowels
+    public static int vowels(){
+        for(i=0;i<sentence.length();i++){
+
+            if(sentence.charAt(i)=='a')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='e')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='i')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='o')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='u')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='A')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='E')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='I')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='O')
+                vowel_count=vowel_count+1;
+            else if(sentence.charAt(i)=='U')
+                vowel_count=vowel_count+1;
+
+        }
+        return vowel_count;
+
+        
+    }
 }
+
+//main class
+public class TextTool{
+    public static void main(String[] args) {
+
+        Counting obj = new Counting();//creating object
+
+        System.out.println("Characters: "+obj.characters());//fatching results
+        System.out.println("Words: "+ obj.words());//fatching results
+        System.out.println("Vowels: "+obj.vowels());//ftching results
+
+        
+    }
+}
+
+
 
