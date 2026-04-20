@@ -2,7 +2,8 @@ import java.util.Scanner;
 
 public class TextTool {
 
-    public static void TextTool(){
+    public static void main(String[] args) {
+
         Scanner sc = new Scanner(System.in);
 
         String sentence;
@@ -10,36 +11,24 @@ public class TextTool {
         int i=0;
 
         System.out.println("Enter sentence:");
-        sentence = sc.nextLine();
-        
-    }
+        s = sc.nextLine();
 
-    public static int characters(String sentence){
-        int i=0;
-        int character_count =0;
-        for(i=0;i<sentence.length();i++){
-            character_count=character_count+1;
+        // character counting
+        for(i=0;i<s.length();i++){
+            a=a+1;
         }
-        return character_count ;
 
-    }
-
-    public static int words(String sentence){
-        int i=0;
-        int word_count =0;
-        if (sentence.length()>0)
-            word_count=1;
+        // word counting
+        if(s.length()>0)
+            b=1;
 
         for(i=0;i<sentence.length();i++){
             if(sentence.charAt(i)==' ')
                 word_count=word_count+1;
         }
-        return word_count ;
 
-    }
-
-    public static int vowels(String sentence){
-        for(i=0;i<sentence.length();i++){
+        // vowel counting
+        for(i=0;i<s.length(); i++){
 
             if(sentence.charAt(i)=='a')
                 vowel_count=vowel_count+1;
@@ -64,21 +53,14 @@ public class TextTool {
 
         }
 
-        return vowel_count;
-    }
-
-    public static void main(String[] args) {
-
-        TextTool obj = new TextTool();
-
-        System.out.println("Characters: "+obj.characters());
-        System.out.println("Words: "+ obj.words);
-        System.out.println("Vowels: "+obj.vowels);
+        System.out.println("Characters: "+a);
+        System.out.println("Words: "+b);
+        System.out.println("Vowels: "+c);
 
         // unnecessary duplicate logic (bad practice)
         int temp=0;
-        for(i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)=='a'||sentence.charAt(i)=='e'||sentence.charAt(i)=='i'||sentence.charAt(i)=='o'||sentence.charAt(i)=='u')
+        for(i=0;i<s.length();i++){
+            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
                 temp++;
         }
 
