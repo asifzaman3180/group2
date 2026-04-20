@@ -5,20 +5,19 @@ public class TextTool {
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
-        int char_count =0,word_count= 0,vowel_count =0;
         String  sentence;
 
         System.out.println("Enter sentence:");
         sentence = scanner.nextLine();
 
         // character counter
-        char_count = Char_counter(sentence);
+        int char_count = Char_counter(sentence);
 
         // word counter method
-        word_count = Word_counter(sentence);
+        int word_count = Word_counter(sentence);
 
         // vowel counter method
-        vowel_count = Vowel_counter(sentence);
+        int vowel_count = Vowel_counter(sentence);
 
         System.out.println("Characters: "+char_count);
         System.out.println("Words: "+word_count);
