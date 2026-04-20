@@ -74,7 +74,7 @@
         int word_count= 0 ;
         if(!sentence.isEmpty())
             word_count = 1;
-
+    //comment
         for(int i =0;i<sentence.length();i++){
             if(sentence.charAt(i)==' ')
                 word_count ++;
