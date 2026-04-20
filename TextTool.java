@@ -3,32 +3,40 @@ import java.util.Scanner;
 public class TextTool {
 
     public static void main(String[] args) {
-
         Scanner scanner = new Scanner(System.in);
-
-        String s;
-        int charCount=0,wordCount=0,vowelCount=0;
-        int i=0;
-
         System.out.println("Enter sentence:");
-        s = scanner.nextLine();
+        String input = scanner.nextLine();
 
-        // character counting
-        for(i=0;i<s.length();i++){
+        System.out.println("Characters: " + countCharacters(input));
+        System.out.println("Words: " + countWords(input));
+        System.out.println("Vowels: " + countVowels(input));
+        
+        scanner.close();
+    }
+
+    public static int countCharacters(String s) {
+	int charCount = 0;
+        for(int i=0;i<s.length();i++){
             charCount=charCount+1;
-        }
+	}
+	return charCount;
+    }
 
-        // word counting
+    public static int countWords(String s) {
+	int wordCount = 0;
         if(s.length()>0)
             wordCount=1;
 
-        for(i=0;i<s.length();i++){
+        for(int i=0;i<s.length();i++){
             if(s.charAt(i)==' ')
                 wordCount=wordCount+1;
         }
+	return wordCount;
+    }
 
-        // vowel counting
-        for(i=0;i<s.length();i++){
+    public static int countVowels(String s) {
+        int vowelCount = 0;
+        for(int i=0;i<s.length();i++){
 
             if(s.charAt(i)=='a')
                 vowelCount = vowelCount+1;
@@ -52,21 +60,6 @@ public class TextTool {
                 vowelCount = vowelCount+1;
 
         }
-
-        System.out.println("Characters: "+charCount);
-        System.out.println("Words: "+b);
-        System.out.println("Vowels: "+c);
-
-        // unnecessary duplicate logic (bad practice)
-        int temp=0;
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
-                temp++;
-        }
-
-        System.out.println("Extra vowel check: "+temp);
-
+        return vowelCount;
     }
-
 }
-
