@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+ 
 public class TextTool {
 
     public static void main(String[] args) {
