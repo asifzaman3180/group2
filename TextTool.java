@@ -17,7 +17,7 @@ public class TextTool {
         System.out.println("Words: "+word_count);
         System.out.println("Vowels: "+vowel_count);
 
-        // unnecessary duplicate logic (bad practice)
+        // worst formatting has been changed into fine format
         int temp=0;
         String vow="aeiou";
         for(char ch : sentence.toCharArray()){
@@ -29,7 +29,7 @@ public class TextTool {
 
    
 }
-
+// new class created for operation and don't need object because methods are static
 class Operation{
      static int vowelCount(String str){
           String vowel="aeiouAEIOU";
