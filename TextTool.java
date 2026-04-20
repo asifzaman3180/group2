@@ -9,13 +9,13 @@ public class TextTool {
 
         String sentence;
         int characters=0,words=0,vowels=0;
-        int i=0;
+        int index=0;
 
         System.out.println("Enter sentence:");
         sentence = scanner.nextLine();
 
         // character counting
-        for(i=0;i<sentence.length();i++){
+        for(index=0;index<sentence.length();index++){
             characters=characters+1;
         }
 
@@ -23,34 +23,34 @@ public class TextTool {
         if(sentence.length()>0)
             words=1;
 
-        for(i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)==' ')
+        for(index=0;index<sentence.length();index++){
+            if(sentence.charAt(index)==' ')
                 words=words+1;
         }
  
 
         // vowel counting
-        for(i=0;i<sentence.length();i++){
+        for(index=0;index<sentence.length();index++){
 
-            if(sentence.charAt(i)=='a')
+            if(sentence.charAt(index)=='a')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='e')
+            else if(sentence.charAt(index)=='e')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='i')
+            else if(sentence.charAt(index)=='i')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='o')
+            else if(sentence.charAt(index)=='o')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='u')
+            else if(sentence.charAt(index)=='u')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='A')
+            else if(sentence.charAt(index)=='A')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='E')
+            else if(sentence.charAt(index)=='E')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='I')
+            else if(sentence.charAt(index)=='I')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='O')
+            else if(sentence.charAt(index)=='O')
                 vowels=vowels+1;
-            else if(sentence.charAt(i)=='U')
+            else if(sentence.charAt(index)=='U')
                 vowels=vowels+1;
 
         }
@@ -61,8 +61,8 @@ public class TextTool {
 
         // unnecessary duplicate logic (bad practice)
         int temp=0;
-        for(i=0;i<sentence.length();i++){
-            if(sentence.charAt(i)=='a'||sentence.charAt(i)=='e'||sentence.charAt(i)=='i'||sentence.charAt(i)=='o'||sentence.charAt(i)=='u')
+        for(index=0;index<sentence.length();index++){
+            if(sentence.charAt(index)=='a'||sentence.charAt(index)=='e'||sentence.charAt(index)=='i'||sentence.charAt(index)=='o'||sentence.charAt(index)=='u')
                 temp++;
         }
 
