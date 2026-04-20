@@ -3,7 +3,8 @@ import java.util.Scanner;
 public class TextTool {
     private String text;
 
-   
+    
+    // Constructor
     public TextTool(String text) {
         this.text = text;
     }
@@ -13,10 +14,10 @@ public class TextTool {
         System.out.println("Enter sentence:");
         String input = scanner.nextLine();
 
-        
+        // Object creation
         TextTool tool = new TextTool(input);
 
-        
+        // Accessing methods through the object
         System.out.println("Characters: " + tool.countCharacters());
         System.out.println("Words: " + tool.countWords());
         System.out.println("Vowels: " + tool.countVowels());
@@ -24,7 +25,7 @@ public class TextTool {
         scanner.close();
     }
 
-    
+    // Method for characters
     public int countCharacters() {
         int charCount = 0;
         for(int i = 0; i < text.length(); i++) {
@@ -33,7 +34,7 @@ public class TextTool {
         return charCount;
     }
 
-    
+    // Method for words
     public int countWords() {
         int wordCount = 0;
         if(text.length() > 0)
@@ -46,7 +47,7 @@ public class TextTool {
         return wordCount;
     }
 
-    
+    // Method for vowels
     public int countVowels() {
         int vowelCount = 0;
         for(int i = 0; i < text.length(); i++) {
