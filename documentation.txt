@@ -1,0 +1,6 @@
+task1: cleaning variable names is done.
+	here a->char_count
+	     b->word_count
+	     c->vow_count
+task2: modularizing into good methods.
+task3: making the code more clean.
