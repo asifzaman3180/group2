@@ -1,0 +1,7 @@
+1. First :  I creat a branch name - "messy_version". From this branch i add the messy code"
+
+2. Second : Then creat a branch name - "cleaning_variable_name".  Then clean the variable name . Then add change. Then commit.
+
+3. third : Creat a branch name - "modularizing_into_method".  Then Modularize method. Then add change. Then commit.
+
+
