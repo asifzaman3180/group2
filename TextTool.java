@@ -1,19 +1,27 @@
 import java.util.Scanner;
 
 public class TextTool {
-//this proses for messy code
+
     public static void main(String[] args) {
+        String text = getInput();
 
+        displayResults(text);
+    }
+
+    // Method to take input
+    public static String getInput() {
         Scanner sc = new Scanner(System.in);
-
         System.out.print("Enter a sentence: ");
-        String text = sc.nextLine();
+        String input = sc.nextLine();
+        sc.close();
+        return input;
+    }
 
+    // Method to display all results
+    public static void displayResults(String text) {
         System.out.println("Characters: " + countCharacters(text));
         System.out.println("Words: " + countWords(text));
         System.out.println("Vowels: " + countVowels(text));
-
-        sc.close();
     }
 
     // Count total characters
@@ -26,7 +34,7 @@ public class TextTool {
         text = text.trim();
 
         if (text.isEmpty()) {
-        return 0;
+            return 0;
         }
 
         return text.split("\\s+").length;
@@ -44,9 +52,6 @@ public class TextTool {
                 count++;
             }
         }
-        //documentation
-        int two=0;
-        int one=0;
 
         return count;
     }
