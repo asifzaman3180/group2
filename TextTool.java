@@ -6,65 +6,65 @@ public class TextTool {
 
         Scanner sc = new Scanner(System.in);
 
-        String s;
-        int a=0,b=0,c=0;
+        String str;
+        int char_count=0,word_count=0,vow_count=0;
         int i=0;
 
         System.out.println("Enter sentence:");
-        s = sc.nextLine();
+        str = sc.nextLine();
 
         // character counting
-        for(i=0;i<s.length();i++){
-            a=a+1;
+        for(i=0;i<str.length();i++){
+            char_count=char_count+1;
         }
 
         // word counting
-        if(s.length()>0)
-            b=1;
+        if(str.length()>0)
+            word_count=1;
 
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)==' ')
-                b=b+1;
+        for(i=0;i<str.length();i++){
+            if(str.charAt(i)==' ')
+                word_count=word_count+1;
         }
 
         // vowel counting
-        for(i=0;i<s.length();i++){
+        for(i=0;i<str.length();i++){
 
-            if(s.charAt(i)=='a')
-                c=c+1;
-            else if(s.charAt(i)=='e')
-                c=c+1;
-            else if(s.charAt(i)=='i')
-                c=c+1;
-            else if(s.charAt(i)=='o')
-                c=c+1;
-            else if(s.charAt(i)=='u')
-                c=c+1;
-            else if(s.charAt(i)=='A')
-                c=c+1;
-            else if(s.charAt(i)=='E')
-                c=c+1;
-            else if(s.charAt(i)=='I')
-                c=c+1;
-            else if(s.charAt(i)=='O')
-                c=c+1;
-            else if(s.charAt(i)=='U')
-                c=c+1;
+            if(str.charAt(i)=='a')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='e')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='i')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='o')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='u')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='A')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='E')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='I')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='O')
+                vow_count=vow_count+1;
+            else if(str.charAt(i)=='U')
+                vow_count=vow_count+1;
 
         }
 
-        System.out.println("Characters: "+a);
-        System.out.println("Words: "+b);
-        System.out.println("Vowels: "+c);
+        System.out.println("Characters: "+char_count);
+        System.out.println("Words: "+word_count);
+        System.out.println("Vowels: "+vow_count);
 
         // unnecessary duplicate logic (bad practice)
-        int temp=0;
-        for(i=0;i<s.length();i++){
-            if(s.charAt(i)=='a'||s.charAt(i)=='e'||s.charAt(i)=='i'||s.charAt(i)=='o'||s.charAt(i)=='u')
+        /*int temp=0;
+        for(i=0;i<str.length();i++){
+            if(str.charAt(i)=='a'||str.charAt(i)=='e'||str.charAt(i)=='i'||str.charAt(i)=='o'||str.charAt(i)=='u')
                 temp++;
         }
 
-        System.out.println("Extra vowel check: "+temp);
+        System.out.println("Extra vowel check: "+temp);*/
 
     }
 
