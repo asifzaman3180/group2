@@ -9,9 +9,9 @@ public class TextTool {
         System.out.println("Enter sentence:");
         sentence = sc.nextLine();
 
-        char_count=charCount(sentence);  // character counting
-        word_count=wordCount(sentence);  // word counting
-        vowel_count=vowelCount(sentence); // vowel counting
+        char_count=Operation.charCount(sentence);  // character counting
+        word_count=Operation.wordCount(sentence);  // word counting
+        vowel_count=Operation.vowelCount(sentence); // vowel counting
 
         System.out.println("Characters: "+char_count);
         System.out.println("Words: "+word_count);
@@ -27,7 +27,11 @@ public class TextTool {
         System.out.println("Extra vowel check(small letter): "+temp);
     }
 
-    static int vowelCount(String str){
+   
+}
+
+class Operation{
+     static int vowelCount(String str){
           String vowel="aeiouAEIOU";
           int count=0;
           for(char ch : str.toCharArray()){
@@ -44,7 +48,7 @@ public class TextTool {
         }
         return cnt;
     }
-    
+
     static int wordCount(String str){
         int count=0;
         if(str.length()>0) count++;
